@@ -42,7 +42,7 @@ window.I18N = {
     "about.f2.k": "Based in",
     "about.f2.v": "Le Chesnay-Rocquencourt, France",
     "about.f3.k": "Languages",
-    "about.f3.v": "French, English",
+    "about.f3.v": "English, French, Spanish",
     "about.f4.k": "Platforms",
     "about.f4.v": "iOS · iPadOS (Apple Developer Program)",
 
@@ -133,7 +133,7 @@ window.I18N = {
     "about.f2.k": "Implantation",
     "about.f2.v": "Le Chesnay-Rocquencourt, France",
     "about.f3.k": "Langues",
-    "about.f3.v": "Français, anglais",
+    "about.f3.v": "Anglais, français, espagnol",
     "about.f4.k": "Plateformes",
     "about.f4.v": "iOS · iPadOS (Apple Developer Program)",
 
@@ -224,7 +224,7 @@ window.I18N = {
     "about.f2.k": "Ubicación",
     "about.f2.v": "Le Chesnay-Rocquencourt, Francia",
     "about.f3.k": "Idiomas",
-    "about.f3.v": "Francés, inglés",
+    "about.f3.v": "Inglés, francés, español",
     "about.f4.k": "Plataformas",
     "about.f4.v": "iOS · iPadOS (Apple Developer Program)",
 

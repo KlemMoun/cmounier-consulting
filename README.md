@@ -1,6 +1,6 @@
 # cmounierconsulting.com
 
-Static bilingual (EN/FR) website for CMounier Consulting SASU, hosted on GitHub Pages.
+Static trilingual (EN/FR/ES) website for CMounier Consulting SASU, hosted on GitHub Pages.
 
 ## Edit content
 | What | File |

@@ -110,5 +110,22 @@ window.GAMES = [
     pageUrl: "nonogramnoir/",
     supportEmail: "nonogramnoir@cmounierconsulting.com",
     privacyUrl: "nonogramnoir/privacy.html"
+  },
+  {
+    slug: "passbell",
+    name: "Passbell",
+    status: "live",
+    badge: { en: "Out now", fr: "Disponible", es: "Disponible" },
+    icon: "assets/games/passbell/icon.png",
+    genre: { en: "Puzzle", fr: "Puzzle", es: "Puzle" },
+    description: {
+      en: "A kitchen timing puzzle: every plate hot at the bell.",
+      fr: "Un casse-tête de cuisine : toutes les assiettes chaudes au coup de cloche.",
+      es: "Un puzle de cocina: cada plato caliente al toque de campana."
+    },
+    appStoreUrl: "https://apps.apple.com/app/id6839401232",
+    pageUrl: "passbell/",
+    supportEmail: "passbell@cmounierconsulting.com",
+    privacyUrl: "passbell/privacy.html"
   }
 ];

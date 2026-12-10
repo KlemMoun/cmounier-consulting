@@ -97,16 +97,16 @@ window.GAMES = [
   {
     slug: "nonogramnoir",
     name: "Nonogram Noir",
-    status: "soon",
-    badge: { en: "Pre-order · Dec 10, 2026", fr: "Précommande · 10 déc. 2026", es: "Reserva · 10 dic. 2026" },
+    status: "live",
+    badge: { en: "Out now", fr: "Disponible", es: "Disponible" },
     icon: "assets/games/nonogramnoir/icon.png",
     genre: { en: "Picture logic", fr: "Logique en image", es: "Lógica en imagen" },
     description: {
-      en: "Picture-logic puzzles in a 1940s missing-person case. Coming soon on the App Store.",
-      fr: "Des grilles de logique en image dans une enquête de 1940. Bientôt sur l'App Store.",
-      es: "Rejillas de lógica en imagen en un caso de desaparición de 1940. Próximamente en el App Store."
+      en: "Picture-logic puzzles in a 1940s missing-person case.",
+      fr: "Des grilles de logique en image dans une enquête de 1940.",
+      es: "Rejillas de lógica en imagen en un caso de desaparición de 1940."
     },
-    preorderUrl: "https://apps.apple.com/app/id6826666557",
+    appStoreUrl: "https://apps.apple.com/app/id6826666557",
     pageUrl: "nonogramnoir/",
     supportEmail: "nonogramnoir@cmounierconsulting.com",
     privacyUrl: "nonogramnoir/privacy.html"

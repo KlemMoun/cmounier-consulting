@@ -28,6 +28,9 @@
     .footer .follow-links { display: flex; gap: 14px; margin: 0; }
     .footer .follow-links a { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 999px; color: inherit; border: 1px solid currentColor; opacity: .85; }
     .footer .follow-links a:hover, .footer .follow-links a:focus-visible { opacity: 1; }
+    .page .game-title { display: flex; align-items: center; gap: 16px; margin-bottom: .5em; }
+    .page .game-title h1 { margin: 0; }
+    .page .game-icon { width: 64px; height: 64px; border-radius: 15px; object-fit: cover; flex-shrink: 0; }
   </style>
 </head>
 <body>
@@ -50,7 +53,7 @@
   <main class="page">
     <div class="container">
       <section id="en" lang="en">
-        <h1>Nonogram Noir — Picture Logic</h1>
+        <div class="game-title"><img class="game-icon" src="../assets/games/nonogramnoir/icon.png" width="64" height="64" alt=""><h1>Nonogram Noir — Picture Logic</h1></div>
         <p class="game-nav"><a href="index.html#en" aria-current="page">About</a> <a href="privacy.html#en">Privacy policy</a> <a href="support.html#en">Support</a></p>
         <!-- store:en -->
         <p><span class="badge badge-live">Out now</span> · iPhone</p>
@@ -64,7 +67,7 @@
         <p style="margin-top:48px"><a href="../index.html">← All games and CMounier Consulting</a></p>
       </section>
       <section id="fr" lang="fr">
-        <h1>Nonogram Noir — Picture Logic</h1>
+        <div class="game-title"><img class="game-icon" src="../assets/games/nonogramnoir/icon.png" width="64" height="64" alt=""><h1>Nonogram Noir — Picture Logic</h1></div>
         <p class="game-nav"><a href="index.html#fr" aria-current="page">Le jeu</a> <a href="privacy.html#fr">Confidentialité</a> <a href="support.html#fr">Assistance</a></p>
         <!-- store:fr -->
         <p><span class="badge badge-live">Disponible</span> · iPhone</p>
@@ -78,7 +81,7 @@
         <p style="margin-top:48px"><a href="../index.html">← Tous les jeux et CMounier Consulting</a></p>
       </section>
       <section id="es" lang="es">
-        <h1>Nonogram Noir — Picture Logic</h1>
+        <div class="game-title"><img class="game-icon" src="../assets/games/nonogramnoir/icon.png" width="64" height="64" alt=""><h1>Nonogram Noir — Picture Logic</h1></div>
         <p class="game-nav"><a href="index.html#es" aria-current="page">El juego</a> <a href="privacy.html#es">Privacidad</a> <a href="support.html#es">Ayuda</a></p>
         <!-- store:es -->
         <p><span class="badge badge-live">Disponible</span> · iPhone</p>

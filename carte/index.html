@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clément Mounier · CMounier Consulting</title>
+<meta name="claude:search" content="A digital business card page for a payments consultant and game studio founder. Shows contact buttons, a save-contact action, a list of published mobile games with App Store links, and a QR code to share the card. Cream paper card on a deep navy background with coral accents.">
+<meta name="description" content="Clément Mounier — conseil en paiements & fintech, fondateur du studio de jeux Mullhaven.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f1830">
+<meta property="og:title" content="Clément Mounier · CMounier Consulting">
+<meta property="og:description" content="Conseil en paiements & fintech · Studio de jeux Mullhaven">
+<meta property="og:url" content="https://www.cmounierconsulting.com/carte/">
+<link rel="icon" href="../assets/games/mullhaven/logo.png">
+<link rel="apple-touch-icon" href="../assets/games/mullhaven/logo.png">
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(../assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(../assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(../assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(../assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+:root{
+  --navy:#1f2e4d; --night:#0f1830; --night2:#16223f; --cream:#f2e8d7; --cream2:#e9dcc6;
+  --coral:#e5603f; --coral2:#f07a59; --wave:#3a79bf; --ink:#e8ecf5; --mute:#9aa6c2; --line:rgba(255,255,255,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;background:var(--night);color:var(--ink);font:400 15px/1.45 Inter,system-ui,-apple-system,sans-serif;
+  background-image:radial-gradient(60rem 40rem at 110% -10%,rgba(229,96,63,.20),transparent 60%),
+                   radial-gradient(50rem 40rem at -20% 30%,rgba(58,121,191,.18),transparent 60%);
+  background-attachment:fixed;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:460px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom))}
+.lang{display:flex;justify-content:flex-end;gap:4px;margin-bottom:14px}
+.lang button{font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;color:var(--mute);background:transparent;border:1px solid transparent;border-radius:99px;padding:7px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--ink);border-color:var(--line);background:rgba(255,255,255,.05)}
+
+/* the paper card */
+.card{position:relative;overflow:hidden;border-radius:22px;padding:26px 24px 30px;color:var(--navy);
+  background:linear-gradient(160deg,#f7efe2 0%,var(--cream) 45%,var(--cream2) 100%);
+  box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 30px 60px -20px rgba(0,0,0,.55),0 12px 24px -12px rgba(0,0,0,.4);
+  aspect-ratio:auto}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
+  background-image:radial-gradient(rgba(31,46,77,.06) 1px,transparent 1px);background-size:3px 3px}
+.brand{display:flex;align-items:center;gap:10px;font:700 11px/1 "Space Grotesk",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--navy)}
+.brand i{width:9px;height:9px;background:var(--coral);transform:rotate(45deg);display:block;border-radius:1px}
+.name{font:700 36px/1.02 "Space Grotesk",sans-serif;letter-spacing:-.02em;margin:34px 0 12px}
+.role{font:500 15.5px/1.35 Inter,sans-serif;color:#33456b}
+.role b{font-weight:600;color:var(--navy)}
+.rule{height:1px;background:rgba(31,46,77,.16);margin:20px 0 14px}
+.career{font:400 12.5px/1.5 Inter,sans-serif;color:#5a6a8a;letter-spacing:.01em}
+.wavesvg{position:absolute;left:0;right:0;bottom:0;width:100%;height:16px;display:block}
+
+/* actions */
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0 14px;width:100%;border:0;cursor:pointer;
+  font:600 16px/1 Inter,sans-serif;color:#fff;background:linear-gradient(180deg,var(--coral2),var(--coral));
+  padding:17px 18px;border-radius:16px;box-shadow:0 10px 24px -10px rgba(229,96,63,.8)}
+.cta svg{width:20px;height:20px}
+.list{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;overflow:hidden;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.row{display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:64px}
+.row+.row{border-top:1px solid var(--line)}
+.row:active{background:rgba(255,255,255,.05)}
+.ico{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(58,121,191,.16);color:#8fb6e6}
+.ico.c{background:rgba(229,96,63,.16);color:var(--coral2)}
+.ico svg{width:19px;height:19px}
+.txt{min-width:0;flex:1}
+  .lbl,.val,.sub{display:block}
+.lbl{font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.val{font:500 15px/1.3 Inter,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.chev{flex:none;color:#5d6a88;width:16px;height:16px}
+
+/* games */
+.sec{display:flex;align-items:center;gap:12px;margin:30px 2px 12px}
+.sec img{width:40px;height:40px;border-radius:10px}
+.sec h2{font:700 20px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.01em}
+.sec p{font-size:12.5px;color:var(--mute);margin-top:3px}
+.game img{flex:none;width:56px;height:56px;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06)}
+.game .val{white-space:normal;font-weight:600}
+.sub{font-size:13px;color:var(--mute);margin-top:3px;line-height:1.3}
+.pill{flex:none;display:flex;align-items:center;gap:4px;font:600 11px/1 Inter,sans-serif;color:#fff;background:rgba(255,255,255,.1);padding:7px 9px;border-radius:99px}
+.pill svg{width:12px;height:12px}
+.badge{display:inline-block;font:700 9.5px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--coral);padding:3px 6px;border-radius:5px;margin-left:6px;vertical-align:2px}
+
+/* share */
+.share{margin-top:30px;text-align:center;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:22px 18px}
+.qr{display:inline-block;background:#fff;border-radius:16px;padding:12px;line-height:0}
+.qr svg{width:168px;height:168px}
+.share p{color:var(--mute);font-size:13px;margin:12px 0 14px}
+.ghost{font:600 14px/1 Inter,sans-serif;color:var(--ink);background:transparent;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 16px;cursor:pointer}
+footer{text-align:center;color:#66718d;font-size:11.5px;margin-top:26px}
+@media (min-width:700px){.wrap{padding-top:48px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <nav class="lang" aria-label="Langue">
+    <button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button>
+  </nav>
+
+  <section class="card" aria-label="Carte de visite">
+    <div class="brand"><i></i>CMounier Consulting</div>
+    <h1 class="name">Clément<br>Mounier</h1>
+    <p class="role"><b data-i="role1">Conseil en paiements &amp; fintech</b><br><span data-i="role2">Fondateur du studio de jeux Mullhaven</span></p>
+    <div class="rule"></div>
+    <p class="career" data-i="career">Plus de 20 ans · BPCE · American Express · IDEMIA · Verifone · Pluxee</p>
+    <svg class="wavesvg" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9 C60 1 120 1 200 8 S340 15 400 6 V16 H0Z" fill="#3a79bf" opacity=".9"/></svg>
+  </section>
+
+  <a class="cta" href="Clement-Mounier.vcf" download="Clement-Mounier.vcf">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+    <span data-i="save">Enregistrer mon contact</span>
+  </a>
+
+  <div class="list">
+    <a class="row" href="https://www.linkedin.com/in/clement-mounier/"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></span><span class="txt"><span class="lbl" data-i="linkedin">LinkedIn</span><span class="val">linkedin.com/in/clement-mounier</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row" href="mailto:mounier.clement@outlook.fr"><span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span><span class="txt"><span class="lbl" data-i="mailC">Conseil · Paiements</span><span class="val">mounier.clement@outlook.fr</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row" href="tel:+33620074338"><span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="txt"><span class="lbl" data-i="phoneC">Téléphone · Conseil</span><span class="val">+33 6 20 07 43 38</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row" href="https://www.cmounierconsulting.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span><span class="txt"><span class="lbl" data-i="site">Site web</span><span class="val">cmounierconsulting.com</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row" href="mailto:cmounier.consulting@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></svg></span><span class="txt"><span class="lbl" data-i="mailCo">Société · CMounier Consulting</span><span class="val">cmounier.consulting@gmail.com</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+  </div>
+
+  <div class="sec">
+    <img src="../assets/games/mullhaven/logo.png" alt="Mullhaven">
+    <div><h2 data-i="games">Mes jeux</h2><p data-i="studio">Studio Mullhaven · jeux premium, sans pub ni achat intégré</p></div>
+  </div>
+  <div class="list">
+    <a class="row" href="mailto:games@cmounierconsulting.com"><span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span><span class="txt"><span class="lbl" data-i="mailG">Jeux · Presse</span><span class="val">games@cmounierconsulting.com</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row" href="tel:+33766006221"><span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="txt"><span class="lbl" data-i="phoneG">Téléphone · Jeux</span><span class="val">+33 7 66 00 62 21</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></a>
+    <a class="row game" href="https://apps.apple.com/app/id6825487295"><img src="../assets/games/parapet/icon.png" alt="" loading="lazy"><span class="txt"><span class="val">Parapet: Castle Defense TD</span><span class="sub" data-g="parapet">Tower defense au tour par tour</span></span><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span></a>
+    <a class="row game" href="https://apps.apple.com/app/id6839401232"><img src="../assets/games/passbell/icon.png" alt="" loading="lazy"><span class="txt"><span class="val">Passbell</span><span class="sub" data-g="passbell">Casse-tête de cuisine et de timing</span></span><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span></a>
+    <a class="row game" href="https://apps.apple.com/app/id6826666557"><img src="../assets/games/nonogramnoir/icon.png" alt="" loading="lazy"><span class="txt"><span class="val">Nonogram Noir: Picture Logic</span><span class="sub" data-g="nonogramnoir">Logique en image, enquête des années 40</span></span><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span></a>
+    <a class="row game" href="https://apps.apple.com/app/id6826829894"><img src="../assets/games/clewmark/icon.png" alt="" loading="lazy"><span class="txt"><span class="val">Clewmark: Logic Mystery</span><span class="sub" data-g="clewmark">Une affaire policière par jour</span></span><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span></a>
+    <a class="row game" href="https://apps.apple.com/app/id6826826622"><img src="../assets/games/joinstead/icon.png" alt="" loading="lazy"><span class="txt"><span class="val">Joinstead: Block Puzzle</span><span class="sub" data-g="joinstead">200 puzzles de blocs, tous résolubles</span></span><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span></a>
+    <a class="row" href="https://apps.apple.com/app-bundle/mullhaven-collection/id6846245187">
+      <span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></span>
+      <span class="txt"><span class="val">Mullhaven Collection</span><span class="sub" data-i="bundle">Plusieurs jeux, un seul achat</span></span>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+    <a class="row" href="https://www.cmounierconsulting.com/mullhaven/">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V8l5 5 4-8 4 8 5-5v12z"/></svg></span>
+      <span class="txt"><span class="val" data-i="studioLink">Découvrir le studio Mullhaven</span></span>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+    </a>
+  </div>
+
+  <section class="share">
+    <div class="qr" role="img" aria-label="QR code"><svg viewBox="0 0 29 29" shape-rendering="crispEdges"><path fill="#0f1830" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM14 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM21 10h1v1h-1zM2 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM24 13h1v1h-1zM28 13h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM27 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM13 16h1v1h-1zM17 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM8 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM0 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM23 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1z"/></svg></div>
+    <p data-i="scan">Scannez pour ouvrir cette carte</p>
+    <button class="ghost" id="shareBtn" data-i="shareBtn">Partager le lien</button>
+  </section>
+
+  <footer>© 2026 CMounier Consulting SASU</footer>
+</main>
+<script>
+(function(){
+  var T={
+    fr:{role1:"Conseil en paiements & fintech",role2:"Fondateur du studio de jeux Mullhaven",career:"Plus de 20 ans · BPCE · American Express · IDEMIA · Verifone · Pluxee",save:"Enregistrer mon contact",site:"Site web",mailC:"Conseil · Paiements",mailG:"Jeux · Presse",phoneC:"Téléphone · Conseil",phoneG:"Téléphone · Jeux",mailCo:"Société · CMounier Consulting",linkedin:"LinkedIn",games:"Mes jeux",studio:"Studio Mullhaven · jeux premium, sans pub ni achat intégré",bundle:"Plusieurs jeux, un seul achat",studioLink:"Découvrir le studio Mullhaven",scan:"Scannez pour ouvrir cette carte",shareBtn:"Partager le lien",copied:"Lien copié",isnew:"Nouveau"},
+    en:{role1:"Payments & fintech consulting",role2:"Founder of Mullhaven, a game studio",career:"20+ years · BPCE · American Express · IDEMIA · Verifone · Pluxee",save:"Save my contact",site:"Website",mailC:"Consulting · Payments",mailG:"Games · Press",phoneC:"Phone · Consulting",phoneG:"Phone · Games",mailCo:"Company · CMounier Consulting",linkedin:"LinkedIn",games:"My games",studio:"Mullhaven studio · premium games, no ads, no in-app purchases",bundle:"Several games, one purchase",studioLink:"Discover the Mullhaven studio",scan:"Scan to open this card",shareBtn:"Share the link",copied:"Link copied",isnew:"New"},
+    es:{role1:"Consultoría en pagos y fintech",role2:"Fundador del estudio de juegos Mullhaven",career:"Más de 20 años · BPCE · American Express · IDEMIA · Verifone · Pluxee",save:"Guardar mi contacto",site:"Sitio web",mailC:"Consultoría · Pagos",mailG:"Juegos · Prensa",phoneC:"Teléfono · Consultoría",phoneG:"Teléfono · Juegos",mailCo:"Empresa · CMounier Consulting",linkedin:"LinkedIn",games:"Mis juegos",studio:"Estudio Mullhaven · juegos premium, sin anuncios ni compras",bundle:"Varios juegos, una sola compra",studioLink:"Descubrir el estudio Mullhaven",scan:"Escanea para abrir esta tarjeta",shareBtn:"Compartir el enlace",copied:"Enlace copiado",isnew:"Nuevo"}
+  };
+  var G={"parapet": {"fr": "Tower defense au tour par tour", "en": "Turn-based tower defense", "es": "Tower defense por turnos"}, "passbell": {"fr": "Casse-tête de cuisine et de timing", "en": "Kitchen timing puzzle", "es": "Puzle de cocina y tiempo"}, "nonogramnoir": {"fr": "Logique en image, enquête des années 40", "en": "Picture logic, a 1940s case", "es": "Lógica en imagen, caso de los años 40"}, "clewmark": {"fr": "Une affaire policière par jour", "en": "One detective case a day", "es": "Un caso policial al día"}, "joinstead": {"fr": "200 puzzles de blocs, tous résolubles", "en": "200 block puzzles, all solvable", "es": "200 puzles de bloques, todos resolubles"}};
+  var cur="fr";
+  function set(l){cur=l;document.documentElement.lang=l;
+    document.querySelectorAll("[data-i]").forEach(function(e){var v=T[l][e.getAttribute("data-i")];if(v)e.textContent=v;});
+    document.querySelectorAll("[data-g]").forEach(function(e){var g=G[e.getAttribute("data-g")];if(g)e.textContent=g[l];});
+    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l);});
+    try{localStorage.setItem("cm-lang",l)}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem("cm-lang")}catch(e){}
+  var nav=(navigator.language||"fr").slice(0,2);
+  set(saved||(T[nav]?nav:"en"));
+  document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.getAttribute("data-l"))};});
+  var today=new Date().toISOString().slice(0,10);
+  document.querySelectorAll("[data-from]").forEach(function(e){if(today>=e.getAttribute("data-from"))e.hidden=false;});
+  var url="https://www.cmounierconsulting.com/carte/";
+  document.getElementById("shareBtn").onclick=function(){
+    if(navigator.share){navigator.share({title:"Clément Mounier",url:url}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){document.getElementById("shareBtn").textContent=T[cur].copied;});}
+  };
+})();
+</script>
+</body>
+</html>

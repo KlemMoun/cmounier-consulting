@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mounier;Clément;;;
+FN:Clément Mounier
+ORG:CMounier Consulting
+TITLE:Conseil en paiements & fintech · Fondateur du studio Mullhaven
+EMAIL;TYPE=INTERNET,WORK,pref:mounier.clement@outlook.fr
+item1.EMAIL;TYPE=INTERNET:cmounier.consulting@gmail.com
+item1.X-ABLabel:CMounier Consulting
+item2.EMAIL;TYPE=INTERNET:games@cmounierconsulting.com
+item2.X-ABLabel:Mullhaven (jeux)
+TEL;TYPE=CELL,VOICE,pref:+33620074338
+item3.TEL;TYPE=VOICE:+33766006221
+item3.X-ABLabel:Mullhaven (jeux)
+URL;TYPE=WORK:https://www.cmounierconsulting.com
+URL:https://www.cmounierconsulting.com/carte/
+item4.URL:https://www.linkedin.com/in/clement-mounier/
+item4.X-ABLabel:LinkedIn
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/clement-mounier/
+NOTE:Studio de jeux Mullhaven : https://www.cmounierconsulting.com/mullhaven/
+END:VCARD
